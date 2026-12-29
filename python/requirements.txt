@@ -1,0 +1,4 @@
+pandas>=3.0
+plotly>=7.3
+circlify
+country_converter

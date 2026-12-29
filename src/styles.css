@@ -1,0 +1,64 @@
+:root {
+  --orange: #e95420;
+  --link: #c7400f;
+  --ink: #333;
+  --muted: #6b6b6b;
+  --line: #ddd;
+}
+
+* { box-sizing: border-box; }
+html { scroll-padding-top: 80px; }
+body { margin: 0; background: #fff; color: var(--ink); font: 17px/1.6 Ubuntu, "Segoe UI", sans-serif; }
+a { color: var(--link); }
+button { font: inherit; cursor: pointer; }
+:focus-visible { outline: 3px solid #140d4f; outline-offset: 2px; }
+
+.navbar {
+  position: sticky; top: 0; z-index: 10;
+  display: flex; flex-wrap: wrap; align-items: center; gap: 4px 36px;
+  padding: 12px 18px; background: var(--orange); color: #fff;
+}
+.brand { font-size: 1.2rem; }
+.navbar nav { display: flex; flex-wrap: wrap; gap: 4px 20px; }
+.navbar nav > * { padding: 4px 0; border: 0; border-bottom: 2px solid transparent; background: none; color: #fff; text-decoration: none; }
+.navbar nav > :hover, .navbar nav > [aria-current] { border-bottom-color: #fff; }
+
+.page { display: grid; grid-template-columns: minmax(0, 800px) 220px; justify-content: center; gap: 36px; padding: 28px 20px 80px; }
+h1 { margin: 0 0 16px; font-size: 2rem; line-height: 1.25; }
+h2 { margin: 44px 0 14px; padding-bottom: 6px; border-bottom: 1px solid var(--line); font-size: 1.55rem; line-height: 1.3; }
+h3 { margin: 30px 0 10px; font-size: 1.25rem; }
+.byline { margin-bottom: 28px; }
+.byline span { display: block; color: var(--muted); font-size: 0.8rem; text-transform: uppercase; }
+blockquote { margin: 20px 0; padding: 2px 18px; border-left: 4px solid var(--line); color: var(--muted); }
+li { overflow-wrap: anywhere; }
+
+aside { position: sticky; top: 90px; align-self: start; max-height: calc(100vh - 110px); overflow: auto; font-size: 0.85rem; }
+aside p { margin: 0 0 6px; }
+aside button { display: block; width: 100%; padding: 4px 0 4px 12px; border: 0; border-left: 2px solid var(--line); background: none; color: var(--muted); line-height: 1.35; text-align: left; }
+aside button:hover, aside button.active { border-color: var(--orange); color: var(--link); }
+
+/* On a phone the charts keep a readable width and scroll sideways */
+.chart-scroll { margin: 28px 0; overflow-x: auto; }
+.chart { min-width: 700px; }
+.worldbank { margin: 28px 0; }
+.worldbank iframe { max-width: 100%; border: 0; }
+figcaption { color: var(--muted); font-size: 0.85rem; }
+
+.datatable { font-size: 0.92rem; }
+.controls { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px 20px; margin: 10px 0; }
+.controls select, .controls input { padding: 5px 8px; border: 1px solid #999; border-radius: 3px; background: #fff; color: inherit; font: inherit; }
+.scroll { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; }
+th { border-bottom: 1px solid #888; text-align: left; }
+th button { padding: 8px 10px; border: 0; background: none; color: inherit; font-weight: 700; white-space: nowrap; }
+th span { color: #999; font-weight: 400; }
+td { padding: 9px 10px; border-bottom: 1px solid var(--line); }
+tbody tr:nth-child(odd) { background: #f8f8f8; }
+.num { text-align: right; font-variant-numeric: tabular-nums; }
+.pager button { margin: 0 8px; padding: 4px 12px; border: 1px solid #bbb; border-radius: 3px; background: #fff; }
+.pager button:disabled { opacity: 0.45; cursor: default; }
+
+@media (max-width: 1000px) {
+  .page { grid-template-columns: minmax(0, 800px); }
+  aside { display: none; }
+}
