@@ -1,6 +1,6 @@
 # Food Insecurity: A Trek Through Data
 
-By Tori Edmunds, Parsa Keyvani, Hannah Kim, and Irene Tait (DSAN 5200).
+By Hannah Kim, Irene Tait, Tori Edmunds, Parsa Keyvani
 
 The team's article, rebuilt as a React site. Python replaces all of the R code.
 
